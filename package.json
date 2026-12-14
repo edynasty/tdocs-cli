@@ -1,0 +1,42 @@
+{
+  "name": "tdocs-cli",
+  "version": "0.1.0",
+  "description": "Zero-dependency cross-platform CLI and Agent Skill for Tencent Docs (Enterprise & Personal) via official Streamable HTTP MCP",
+  "type": "module",
+  "license": "MIT",
+  "author": "edynasty",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/edynasty/tdocs-cli.git"
+  },
+  "homepage": "https://github.com/edynasty/tdocs-cli#readme",
+  "bugs": {
+    "url": "https://github.com/edynasty/tdocs-cli/issues"
+  },
+  "keywords": [
+    "tencent-docs",
+    "qqdocs",
+    "cli",
+    "mcp",
+    "agent-skill",
+    "markdown-sync",
+    "smartcanvas",
+    "smartsheet"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "tdocs": "./bin/tdocs.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
