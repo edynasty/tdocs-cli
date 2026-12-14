@@ -27,7 +27,7 @@
     "node": ">=20.0.0"
   },
   "bin": {
-    "tdocs": "./bin/tdocs.mjs"
+    "tdocs": "bin/tdocs.mjs"
   },
   "files": [
     "bin/",
